@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.DS_Store
+
+# Secretos y firma
+app/google-services.json
+secrets.properties
+*.jks
+*.keystore
+
+# APKs: ignorar todas menos la de entrega
+*.apk
+!apk/app-debug.apk
