@@ -1,0 +1,8 @@
+<resources>
+    <!-- TODO [CONFIGURABLE]: textos -->
+    <string name="app_name">FixITQ</string>
+    <string name="subtitulo">Reporte de incidencias en campus</string>
+    <string name="estatus_pendiente">Pendiente</string>
+    <string name="estatus_proceso">En proceso</string>
+    <string name="estatus_resuelto">Resuelto</string>
+</resources>

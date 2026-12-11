@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO [CONFIGURABLE]: paleta institucional -->
+    <color name="color_primary">#1B396A</color>
+    <color name="color_primary_dark">#102445</color>
+    <color name="color_primary_light">#E8EEF7</color>
+    <color name="color_secondary">#E65100</color>
+    <color name="color_background">#F5F7FA</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="text_primary">#1C1E21</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- TODO [CONFIGURABLE]: colores de estatus -->
+    <color name="status_pendiente">#D32F2F</color>
+    <color name="status_pendiente_bg">#FFEBEE</color>
+    <color name="status_proceso">#B45309</color>
+    <color name="status_proceso_bg">#FFF3E0</color>
+    <color name="status_resuelto">#2E7D32</color>
+    <color name="status_resuelto_bg">#E8F5E9</color>
+</resources>
